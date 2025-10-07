@@ -1,0 +1,5 @@
+{
+  "name": "Receipt Analyzer",
+  "description": "An application to process scanned receipts from image or PDF files, extract key information using OCR, classify each receipt, and generate a structured report in Excel (.xlsx) format.",
+  "requestFramePermissions": []
+}
